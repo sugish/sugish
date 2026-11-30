@@ -1,16 +1,21 @@
 # Four questions in number theory and representation theory
 
-I study questions about primes, lattices, and finite groups. These projects include mathematical proofs, reproducible computations, and, in several cases, Lean formalizations.
+I study how much arithmetic information can be recovered from the numbers we can count.
 
-**[Prime races](https://github.com/sugish/prime-race-23-83) · Why 2,539 versus 1,959,241?**  
-Two quadratic forms each represent one sixth of all primes in the limit. One first exceeds that share at 2,539; the other takes until 1,959,241. Assuming the generalized Riemann hypothesis (GRH) for four L-functions, the early leader also spends more time ahead on a logarithmic scale.
+### How many endomorphism counts identify a supersingular elliptic curve?
 
-**[Gross lattices](https://github.com/sugish/gross-lattice-crossings) · How far must we search before each lattice wins?**  
-At a given norm, the lattice with more primitive vectors wins. My preprint gives a search bound of 400p for every pair of distinct maximal-order types. At p = 59, one explicit pair first wins in opposite directions at norms 16 and 19. [Paper](https://github.com/sugish/gross-lattice-crossings/blob/main/paper/gross-lattice-crossings.pdf) · [What Lean verifies](https://github.com/sugish/gross-lattice-crossings/tree/main/lean)
+In characteristic $p$, counting geometric endomorphisms in each degree through $\lfloor(p+4)/15\rfloor$ determines the Frobenius orbit of the curve's $j$-invariant. The last degree is needed for every prime congruent to 11 or 14 modulo 15. At $p=59$, two curves tie in degrees 1, 2 and 3. Degree 4 separates them with eight endomorphisms on one curve and six on the other. A companion paper bounds the first difference in each direction for the associated primitive Gross lattice counts. [Recognition theorem](https://github.com/sugish/gross-lattice-crossings/blob/2d04a608346e7e75f570191cb63ddd61a33fede1/paper/recognition/sharp-recognition.tex#L52-L68) · [Gross lattice crossings](https://github.com/sugish/gross-lattice-crossings#the-general-upper-bound)
 
-**[Finite unitary theta lifts](https://github.com/sugish/finite-unitary-theta-stability) · Why do the indices go 3, 6, 12, then back to 3?**  
-One target rank below stability, an integer lattice measures which character data can be recovered. Its index in the stable lattice is 3, 6, and 12 at source ranks 2, 3, and 4, then 3 at every rank from 5 onward.
+My latest research draft asks for the first CM lift whose endomorphisms form the full ring of integers of an imaginary quadratic field. The worst such minimum discriminant in characteristic $p$, measured in absolute value and divided by $p$, has upper limit $3/8$ as $p$ varies. [Draft and finite checks](https://github.com/sugish/gross-lattice-crossings/blob/93e095b7b92a118419b3dc65d5d17cb4dbef2dab/paper/fundamental-cm/draft.md)
 
-**[Oscillations in cubic fields](https://github.com/sugish/cubic-lattice-oscillations) · Why does a lattice index swing above and below its main term?**
+### Which quadratic form spends more time above its share of the primes?
 
-In two cubic fields, the logarithm of a factorial lattice index makes large excursions in both directions. The proof works without GRH: either a pole survives to the right of the critical line, or values of the Riemann zeta function at Artin L-function zeros on the line yield the oscillation.
+The forms $u^2+uv+6v^2$ and $u^2+uv+21v^2$ each represent one sixth of the primes in the limit. Assuming GRH for four specified $L$-functions, the second form's lower logarithmic lead density exceeds the first form's upper logarithmic lead density. The comparison holds even without knowing whether either lead density converges. [The two certified gaps](https://github.com/sugish/prime-race-23-83/blob/01352309ef86f2b2bfee42c7af2b80097d6eace5/README.md#the-comparison)
+
+### Which character values survive a finite unitary theta lift?
+
+At target rank $2r-1$, an integer combination of source character values for $U_r(2)$ is recoverable precisely when the sum of its coefficients is divisible by $3,6,12,3$ for $r=2,3,4,\ge5$, respectively. For instance, a lift from rank 4 to rank 7 recovers the difference of any two class values. Recovering one class value on its own takes a multiplier of 12. [Boundary theorem and proof](https://github.com/sugish/finite-unitary-theta-stability/blob/1d1d5e4a9fdd5b9fd4f73e25436eca33aa7a1f4d/boundary-index.md#which-character-values-can-be-recovered-at-the-boundary)
+
+### How far does a factorial lattice index swing from its main term?
+
+In each of the cubic fields of discriminants $-23$ and $-31$, the centered logarithmic index makes large excursions in both directions infinitely often, unconditionally. Its first negative value occurs at 585 in the first field and 8,995 in the second. A second theorem determines how damping the weights changes the sign behavior for the least-common-multiple lattice. [Factorial lattice theorem](https://github.com/sugish/cubic-lattice-oscillations/blob/c83a13a23862af61a1a5861ed862218125be4c0b/main-theorem.en.md) · [Effect of damping](https://github.com/sugish/cubic-lattice-oscillations/blob/c83a13a23862af61a1a5861ed862218125be4c0b/weights.en.md#unconditional-sign-and-oscillation)
