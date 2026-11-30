@@ -14,6 +14,3 @@ One target rank below stability, an integer lattice measures which character dat
 **[Oscillations in cubic fields](https://github.com/sugish/cubic-lattice-oscillations) · Why does a lattice index swing above and below its main term?**
 
 In two cubic fields, the logarithm of a factorial lattice index makes large excursions in both directions. The proof works without GRH: either a pole survives to the right of the critical line, or values of the Riemann zeta function at Artin L-function zeros on the line yield the oscillation.
-
-**日本語で読む方へ**  
-初めての方には、具体的な数字から入れる[素数レースの日本語版](https://github.com/sugish/prime-race-23-83/blob/main/README.ja.md)がおすすめです。論文とLeanの証明を読みたい方は[Gross格子](https://github.com/sugish/gross-lattice-crossings#japanese-summary)からどうぞ。
