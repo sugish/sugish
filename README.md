@@ -2,6 +2,14 @@
 
 I'm Hiroki Sugishita. I study how much arithmetic information can be recovered from the numbers we can count.
 
+| Research repository | Paper | Zenodo DOI |
+|---|---|---|
+| [Gross lattices and supersingular curves](https://github.com/sugish/gross-lattice-crossings) | A sharp degree bound for recognizing supersingular elliptic curves from endomorphism counts | [10.5281/zenodo.24745055](https://doi.org/10.5281/zenodo.24745055) |
+| [Gross lattices and supersingular curves](https://github.com/sugish/gross-lattice-crossings) | Primitive representation counts of Gross lattices cross at linear norm | [10.5281/zenodo.24745122](https://doi.org/10.5281/zenodo.24745122) |
+| [Prime races for quadratic forms](https://github.com/sugish/prime-race-23-83) | Logarithmic lead densities for the principal forms of discriminants −23 and −83 | [10.5281/zenodo.24745936](https://doi.org/10.5281/zenodo.24745936) |
+| [Factorial lattices in cubic fields](https://github.com/sugish/cubic-lattice-oscillations) | Two-sided oscillations of factorial lattice indices in two complex cubic fields | [10.5281/zenodo.24746133](https://doi.org/10.5281/zenodo.24746133) |
+| [Finite unitary theta lifts](https://github.com/sugish/finite-unitary-theta-stability) | Integral recovery of character values at the boundary of finite unitary theta lifts | [10.5281/zenodo.24745897](https://doi.org/10.5281/zenodo.24745897) |
+
 ### How many endomorphism counts identify a supersingular elliptic curve?
 
 In characteristic $p$, Ogg's theorem applied to differences of theta series shows that counting geometric endomorphisms in each degree through $g(X_0(p))=p/12+O(1)$ determines the Frobenius orbit of the curve's $j$-invariant. The recognition paper sharpens this cutoff to $\lfloor(p+4)/15\rfloor$. The last degree is needed for every prime congruent to 11 or 14 modulo 15, two classes of combined relative density $1/4$ among the primes. At $p=59$, two curves tie through degree 3, then have eight and six endomorphisms in degree 4. [Read the recognition paper (PDF, Theorem 1.1 on page 1)](https://github.com/sugish/gross-lattice-crossings/blob/914f6a12cacd709e932bd2a7d80826f69b2f6351/paper/recognition/sharp-recognition.pdf) · [Proof source and comparison with Ogg's bound](https://github.com/sugish/gross-lattice-crossings/blob/914f6a12cacd709e932bd2a7d80826f69b2f6351/paper/recognition/sharp-recognition.tex#L53-L118) · [Explore the Gross lattice results by question](https://github.com/sugish/gross-lattice-crossings#research-questions)
